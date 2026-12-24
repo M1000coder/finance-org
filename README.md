@@ -2,7 +2,10 @@
 
 ![Finance Org hero](assets/hero.svg)
 
-**Learn how money works — education only, no personal financial advice.**
+**Learn how money works, concept by concept — education only, no personal advice.**
+
+> Proof: 19 named agents across interest, budgeting and investing concepts, a Verifier on every plan, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
