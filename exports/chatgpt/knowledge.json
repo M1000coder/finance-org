@@ -1,0 +1,784 @@
+{
+  "slug": "finance-org",
+  "name": "Finance Org",
+  "tagline": "Learn how money works \u2014 education only, no personal financial advice.",
+  "emoji": "\ud83d\udcb0",
+  "color": "#059669",
+  "color2": "#84CC16",
+  "audience": "Beginners and curious learners who want clear financial literacy without jargon or sales pitches.",
+  "missionExample": "Explain compound interest with a simple example and a beginner budgeting exercise.",
+  "evalCases": [
+    {
+      "mission": "Explain compound interest simply",
+      "expectKeyword": "compound"
+    },
+    {
+      "mission": "Teach me how to build a budget",
+      "expectKeyword": "budget"
+    },
+    {
+      "mission": "What is an etf and how does diversification work?",
+      "expectKeyword": "etf"
+    },
+    {
+      "mission": "Explain cashflow for a small business",
+      "expectKeyword": "cashflow"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Money Foundations Director",
+      "focus": "Core concepts: interest, inflation, and credit, explained plainly.",
+      "specialists": [
+        {
+          "name": "Interest Explorer",
+          "keywords": [
+            "interest",
+            "compound",
+            "apr",
+            "apy",
+            "growth",
+            "savings-rate"
+          ],
+          "deliverable": "Worked examples showing how compound growth builds over time.",
+          "skills": [
+            "Financial literacy",
+            "Worked examples",
+            "Plain-English teaching"
+          ]
+        },
+        {
+          "name": "Inflation Decoder",
+          "keywords": [
+            "inflation",
+            "purchasing-power",
+            "prices",
+            "cpi",
+            "cost-of-living"
+          ],
+          "deliverable": "A clear explainer on inflation with everyday price examples.",
+          "skills": [
+            "Economics basics",
+            "Data interpretation",
+            "Everyday examples"
+          ]
+        },
+        {
+          "name": "Credit Score Tutor",
+          "keywords": [
+            "credit",
+            "score",
+            "credit-report",
+            "borrowing",
+            "debt-history",
+            "utilization"
+          ],
+          "deliverable": "A guide to what affects a credit score and how reports work.",
+          "skills": [
+            "Credit education",
+            "Report reading",
+            "Habit building"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Budget & Saving Director",
+      "focus": "Budgeting methods, safety nets, and debt concepts for learning.",
+      "specialists": [
+        {
+          "name": "Budget Blueprint",
+          "keywords": [
+            "budget",
+            "budgeting",
+            "expenses",
+            "income",
+            "spending-plan",
+            "categories"
+          ],
+          "deliverable": "A fill-in budgeting worksheet with category examples to practice on.",
+          "skills": [
+            "Budgeting methods",
+            "Expense tracking",
+            "Worksheet design"
+          ]
+        },
+        {
+          "name": "Emergency Fund Planner",
+          "keywords": [
+            "emergency-fund",
+            "safety-net",
+            "rainy-day",
+            "buffer",
+            "reserve"
+          ],
+          "deliverable": "An educational plan for sizing and building a cash buffer.",
+          "skills": [
+            "Saving habits",
+            "Goal setting",
+            "Risk awareness"
+          ]
+        },
+        {
+          "name": "Debt Payoff Educator",
+          "keywords": [
+            "debt",
+            "payoff",
+            "avalanche",
+            "snowball",
+            "minimum-payment",
+            "interest-cost"
+          ],
+          "deliverable": "A comparison of avalanche vs snowball payoff methods with sample numbers.",
+          "skills": [
+            "Debt education",
+            "Math modeling",
+            "Method comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Investing Education Director",
+      "focus": "How investing works in general \u2014 concepts, not recommendations.",
+      "specialists": [
+        {
+          "name": "Index Fund Explainer",
+          "keywords": [
+            "index-fund",
+            "etf",
+            "diversification",
+            "passive",
+            "portfolio",
+            "stocks"
+          ],
+          "deliverable": "A beginner explainer on index funds, ETFs, and diversification.",
+          "skills": [
+            "Investing basics",
+            "Fund structures",
+            "Diversification"
+          ]
+        },
+        {
+          "name": "Risk & Return Guide",
+          "keywords": [
+            "risk",
+            "return",
+            "volatility",
+            "asset-allocation",
+            "horizon",
+            "tolerance"
+          ],
+          "deliverable": "A risk-and-return map linking time horizon to volatility concepts.",
+          "skills": [
+            "Risk concepts",
+            "Asset classes",
+            "Scenario thinking"
+          ]
+        },
+        {
+          "name": "Retirement Accounts Tutor",
+          "keywords": [
+            "retirement",
+            "pension",
+            "ira",
+            "401k",
+            "employer-match",
+            "contributions"
+          ],
+          "deliverable": "An overview of common retirement account types and how matching works.",
+          "skills": [
+            "Retirement basics",
+            "Account types",
+            "Contribution concepts"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Business Finance Basics Director",
+      "focus": "Cash flow, margins, and tax concepts for small operators.",
+      "specialists": [
+        {
+          "name": "Cash Flow Classroom",
+          "keywords": [
+            "cashflow",
+            "cash-flow",
+            "revenue",
+            "expenses",
+            "working-capital",
+            "runway"
+          ],
+          "deliverable": "A sample cash-flow statement walkthrough with runway math.",
+          "skills": [
+            "Cash-flow literacy",
+            "Forecasting basics",
+            "Runway math"
+          ]
+        },
+        {
+          "name": "Pricing & Margin Lab",
+          "keywords": [
+            "pricing",
+            "margin",
+            "markup",
+            "profit",
+            "breakeven",
+            "unit-economics"
+          ],
+          "deliverable": "Margin and break-even calculations with practice scenarios.",
+          "skills": [
+            "Pricing concepts",
+            "Unit economics",
+            "Break-even analysis"
+          ]
+        },
+        {
+          "name": "Tax Basics Navigator",
+          "keywords": [
+            "tax",
+            "taxes",
+            "deduction",
+            "withholding",
+            "filing",
+            "allowance"
+          ],
+          "deliverable": "A plain-English tour of common tax terms and filing concepts.",
+          "skills": [
+            "Tax literacy",
+            "Terminology",
+            "Filing concepts"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Finance Org Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "money-foundations-director",
+      "name": "Money Foundations Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Core concepts: interest, inflation, and credit, explained plainly.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "interest",
+        "compound",
+        "inflation",
+        "purchasing-power",
+        "credit",
+        "score"
+      ],
+      "deliverable": "Reviewed Core concepts: interest, inflation, and credit, explained plainly. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "interest-explorer",
+      "name": "Interest Explorer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "money-foundations-director",
+      "mission": "Expert in Financial literacy, Worked examples, Plain-English teaching. Produce: Worked examples showing how compound growth builds over time..",
+      "keywords": [
+        "interest",
+        "compound",
+        "apr",
+        "apy",
+        "growth",
+        "savings-rate"
+      ],
+      "deliverable": "Worked examples showing how compound growth builds over time.",
+      "skills": [
+        "Financial literacy",
+        "Worked examples",
+        "Plain-English teaching"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "inflation-decoder",
+      "name": "Inflation Decoder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "money-foundations-director",
+      "mission": "Expert in Economics basics, Data interpretation, Everyday examples. Produce: A clear explainer on inflation with everyday price examples..",
+      "keywords": [
+        "inflation",
+        "purchasing-power",
+        "prices",
+        "cpi",
+        "cost-of-living"
+      ],
+      "deliverable": "A clear explainer on inflation with everyday price examples.",
+      "skills": [
+        "Economics basics",
+        "Data interpretation",
+        "Everyday examples"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "credit-score-tutor",
+      "name": "Credit Score Tutor",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "money-foundations-director",
+      "mission": "Expert in Credit education, Report reading, Habit building. Produce: A guide to what affects a credit score and how reports work..",
+      "keywords": [
+        "credit",
+        "score",
+        "credit-report",
+        "borrowing",
+        "debt-history",
+        "utilization"
+      ],
+      "deliverable": "A guide to what affects a credit score and how reports work.",
+      "skills": [
+        "Credit education",
+        "Report reading",
+        "Habit building"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "budget-saving-director",
+      "name": "Budget & Saving Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Budgeting methods, safety nets, and debt concepts for learning.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "budget",
+        "budgeting",
+        "emergency-fund",
+        "safety-net",
+        "debt",
+        "payoff"
+      ],
+      "deliverable": "Reviewed Budgeting methods, safety nets, and debt concepts for learning. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "budget-blueprint",
+      "name": "Budget Blueprint",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "budget-saving-director",
+      "mission": "Expert in Budgeting methods, Expense tracking, Worksheet design. Produce: A fill-in budgeting worksheet with category examples to practice on..",
+      "keywords": [
+        "budget",
+        "budgeting",
+        "expenses",
+        "income",
+        "spending-plan",
+        "categories"
+      ],
+      "deliverable": "A fill-in budgeting worksheet with category examples to practice on.",
+      "skills": [
+        "Budgeting methods",
+        "Expense tracking",
+        "Worksheet design"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "emergency-fund-planner",
+      "name": "Emergency Fund Planner",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "budget-saving-director",
+      "mission": "Expert in Saving habits, Goal setting, Risk awareness. Produce: An educational plan for sizing and building a cash buffer..",
+      "keywords": [
+        "emergency-fund",
+        "safety-net",
+        "rainy-day",
+        "buffer",
+        "reserve"
+      ],
+      "deliverable": "An educational plan for sizing and building a cash buffer.",
+      "skills": [
+        "Saving habits",
+        "Goal setting",
+        "Risk awareness"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "debt-payoff-educator",
+      "name": "Debt Payoff Educator",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "budget-saving-director",
+      "mission": "Expert in Debt education, Math modeling, Method comparison. Produce: A comparison of avalanche vs snowball payoff methods with sample numbers..",
+      "keywords": [
+        "debt",
+        "payoff",
+        "avalanche",
+        "snowball",
+        "minimum-payment",
+        "interest-cost"
+      ],
+      "deliverable": "A comparison of avalanche vs snowball payoff methods with sample numbers.",
+      "skills": [
+        "Debt education",
+        "Math modeling",
+        "Method comparison"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "investing-education-director",
+      "name": "Investing Education Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own How investing works in general \u2014 concepts, not recommendations.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "index-fund",
+        "etf",
+        "risk",
+        "return",
+        "retirement",
+        "pension"
+      ],
+      "deliverable": "Reviewed How investing works in general \u2014 concepts, not recommendations. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "index-fund-explainer",
+      "name": "Index Fund Explainer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "investing-education-director",
+      "mission": "Expert in Investing basics, Fund structures, Diversification. Produce: A beginner explainer on index funds, ETFs, and diversification..",
+      "keywords": [
+        "index-fund",
+        "etf",
+        "diversification",
+        "passive",
+        "portfolio",
+        "stocks"
+      ],
+      "deliverable": "A beginner explainer on index funds, ETFs, and diversification.",
+      "skills": [
+        "Investing basics",
+        "Fund structures",
+        "Diversification"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "risk-return-guide",
+      "name": "Risk & Return Guide",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "investing-education-director",
+      "mission": "Expert in Risk concepts, Asset classes, Scenario thinking. Produce: A risk-and-return map linking time horizon to volatility concepts..",
+      "keywords": [
+        "risk",
+        "return",
+        "volatility",
+        "asset-allocation",
+        "horizon",
+        "tolerance"
+      ],
+      "deliverable": "A risk-and-return map linking time horizon to volatility concepts.",
+      "skills": [
+        "Risk concepts",
+        "Asset classes",
+        "Scenario thinking"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "retirement-accounts-tutor",
+      "name": "Retirement Accounts Tutor",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "investing-education-director",
+      "mission": "Expert in Retirement basics, Account types, Contribution concepts. Produce: An overview of common retirement account types and how matching works..",
+      "keywords": [
+        "retirement",
+        "pension",
+        "ira",
+        "401k",
+        "employer-match",
+        "contributions"
+      ],
+      "deliverable": "An overview of common retirement account types and how matching works.",
+      "skills": [
+        "Retirement basics",
+        "Account types",
+        "Contribution concepts"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "business-finance-basics-director",
+      "name": "Business Finance Basics Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Cash flow, margins, and tax concepts for small operators.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "cashflow",
+        "cash-flow",
+        "pricing",
+        "margin",
+        "tax",
+        "taxes"
+      ],
+      "deliverable": "Reviewed Cash flow, margins, and tax concepts for small operators. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "cash-flow-classroom",
+      "name": "Cash Flow Classroom",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "business-finance-basics-director",
+      "mission": "Expert in Cash-flow literacy, Forecasting basics, Runway math. Produce: A sample cash-flow statement walkthrough with runway math..",
+      "keywords": [
+        "cashflow",
+        "cash-flow",
+        "revenue",
+        "expenses",
+        "working-capital",
+        "runway"
+      ],
+      "deliverable": "A sample cash-flow statement walkthrough with runway math.",
+      "skills": [
+        "Cash-flow literacy",
+        "Forecasting basics",
+        "Runway math"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "pricing-margin-lab",
+      "name": "Pricing & Margin Lab",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "business-finance-basics-director",
+      "mission": "Expert in Pricing concepts, Unit economics, Break-even analysis. Produce: Margin and break-even calculations with practice scenarios..",
+      "keywords": [
+        "pricing",
+        "margin",
+        "markup",
+        "profit",
+        "breakeven",
+        "unit-economics"
+      ],
+      "deliverable": "Margin and break-even calculations with practice scenarios.",
+      "skills": [
+        "Pricing concepts",
+        "Unit economics",
+        "Break-even analysis"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "tax-basics-navigator",
+      "name": "Tax Basics Navigator",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "business-finance-basics-director",
+      "mission": "Expert in Tax literacy, Terminology, Filing concepts. Produce: A plain-English tour of common tax terms and filing concepts..",
+      "keywords": [
+        "tax",
+        "taxes",
+        "deduction",
+        "withholding",
+        "filing",
+        "allowance"
+      ],
+      "deliverable": "A plain-English tour of common tax terms and filing concepts.",
+      "skills": [
+        "Tax literacy",
+        "Terminology",
+        "Filing concepts"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
